@@ -9,9 +9,9 @@ packet of instant noodles into a restaurant-grade bowl.
 import os
 
 ENTRY = (
-    "Crack an egg into the broth off the heat, swirl in a knob of "
-    "butter and a spoon of chili crisp -- suddenly it's not instant "
-    "noodles, it's dinner."
+    "Crack an egg into the broth off the heat, swirl in butter and "
+    "a spoon of chili crisp -- the yolk turns to silk, and suddenly "
+    "it's not instant noodles, it's dinner."
 )
 
 MAX_CHARS = 180
