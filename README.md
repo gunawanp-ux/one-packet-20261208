@@ -15,7 +15,7 @@ Entry for the make.fun competition **One Packet, One Genius Upgrade**: one vivid
 python3 main.py
 ```
 
-Writes the sentence to `/output/entry.txt` (146 characters, cap 180).
+Writes the sentence to `/output/entry.txt` (145 characters, cap 180).
 
 ## License
 
